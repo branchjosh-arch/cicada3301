@@ -1,0 +1,6 @@
+You are performing an independent visual transcription of one image. Use only the attached image pixels. Do not search, use external tools, rely on familiar text, or infer meaning. Read each visible text line in top-to-bottom order and each line left to right. Transcribe the visible Unicode runic characters exactly, one source line per output line. Preserve one "?" for each visibly present glyph position you cannot read confidently. Do not fill gaps, infer likely words, translate, decode, or alter a glyph based on context. Do not transcribe punctuation as glyphs; describe any separators and unreadable boundaries in notes. If resolution is insufficient, state that in notes rather than guessing.
+Return the following two sections, with each heading on its own line:
+TRANSCRIPTION
+[only runes, "?" placeholders, and line breaks]
+NOTES
+[uncertainties and unreadable boundaries by line/glyph position, or "None"]
