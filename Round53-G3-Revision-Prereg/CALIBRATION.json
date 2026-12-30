@@ -1,0 +1,201 @@
+{
+  "repo": [
+    "Dukotah/cicada3301",
+    "m74448384-sudo/cicada3301"
+  ],
+  "refs": [
+    "877c95e80f25420e5821024f0a940f616f54c407",
+    "4a020f0e20a5ba6ddeb13e5ccf5a530052b5a8c8"
+  ],
+  "rows": [
+    {
+      "sid": "S2-003",
+      "x86_blob": "6e912e3aab15fd6b2d0d8276d31f3fd84d6e3469",
+      "arm_blob": "f95aa44c29311871bcd24d72ad9e2c7c62751502",
+      "n": 57345053,
+      "strict_fields_equal": true,
+      "valid_histograms": true,
+      "l1_over_2": 15,
+      "changed_bins": 30,
+      "max_bin_delta": 1
+    },
+    {
+      "sid": "S2-004",
+      "x86_blob": "5180ec049881c564ae6f928a718a0f9bc41d06cb",
+      "arm_blob": "a809b6c2bf8f5362cd724802b2b4e0833659301f",
+      "n": 57345053,
+      "strict_fields_equal": true,
+      "valid_histograms": true,
+      "l1_over_2": 16,
+      "changed_bins": 32,
+      "max_bin_delta": 1
+    },
+    {
+      "sid": "S2-005",
+      "x86_blob": "9421a164fed6fbfc281e5d7cee2806a78e7c7681",
+      "arm_blob": "5068d32e209045ba28e3be18ec0189646b44351d",
+      "n": 57345053,
+      "strict_fields_equal": true,
+      "valid_histograms": true,
+      "l1_over_2": 12,
+      "changed_bins": 20,
+      "max_bin_delta": 3
+    },
+    {
+      "sid": "S2-006",
+      "x86_blob": "cff6f4336e360f1292cfcb8f4a8fcf0bb17e126b",
+      "arm_blob": "86f2a085031f58fc734dacd69cd114057dd536fc",
+      "n": 57345054,
+      "strict_fields_equal": true,
+      "valid_histograms": true,
+      "l1_over_2": 14,
+      "changed_bins": 26,
+      "max_bin_delta": 2
+    },
+    {
+      "sid": "S2-007",
+      "x86_blob": "3c6772cec2507bad83c3f6f5e8160ae7b10f8ac2",
+      "arm_blob": "36c5a3a83033ec2e90fcb8f07f0747f0727cabdd",
+      "n": 56820551,
+      "strict_fields_equal": true,
+      "valid_histograms": true,
+      "l1_over_2": 12,
+      "changed_bins": 23,
+      "max_bin_delta": 2
+    },
+    {
+      "sid": "S2-008",
+      "x86_blob": "755f90ef79fe2876da31e3fddec146648be7d6d3",
+      "arm_blob": "f3f992d81d8e985a83184ab5808ec80b261ca0b4",
+      "n": 56820552,
+      "strict_fields_equal": true,
+      "valid_histograms": true,
+      "l1_over_2": 14,
+      "changed_bins": 28,
+      "max_bin_delta": 1
+    },
+    {
+      "sid": "S2-009",
+      "x86_blob": "1f30e9b74d5c756d8a383782697a04a48c6021d8",
+      "arm_blob": "84c7c1468d87e14523c649345a7ad432719e69b5",
+      "n": 56820552,
+      "strict_fields_equal": true,
+      "valid_histograms": true,
+      "l1_over_2": 14,
+      "changed_bins": 26,
+      "max_bin_delta": 2
+    },
+    {
+      "sid": "S2-010",
+      "x86_blob": "cd685fb1a37fbe07f1fca37674ce7faec4c5b1a4",
+      "arm_blob": "4e69d8cea666fd5b399df331cb6ec74b35cc7221",
+      "n": 56820552,
+      "strict_fields_equal": true,
+      "valid_histograms": true,
+      "l1_over_2": 8,
+      "changed_bins": 16,
+      "max_bin_delta": 1
+    },
+    {
+      "sid": "S2-011",
+      "x86_blob": "c51f4e33128c1e347b4b271b41fe7c0c2ec46e1f",
+      "arm_blob": "992be7b6ff1a8cd13b89da0ac5d7dfd9d6dbc3f9",
+      "n": 56820552,
+      "strict_fields_equal": true,
+      "valid_histograms": true,
+      "l1_over_2": 5,
+      "changed_bins": 10,
+      "max_bin_delta": 1
+    },
+    {
+      "sid": "S2-012",
+      "x86_blob": "fe733ff16f5c1da1e19dd6ce7fa633874886c53f",
+      "arm_blob": "576af9c3ffde9a6801a6b8f3dbb7898cbc743212",
+      "n": 56820552,
+      "strict_fields_equal": true,
+      "valid_histograms": true,
+      "l1_over_2": 7,
+      "changed_bins": 14,
+      "max_bin_delta": 1
+    },
+    {
+      "sid": "S2-013",
+      "x86_blob": "5549900cc8db0f23f561e659aa9a354c0884f052",
+      "arm_blob": "7103f14dd7fb94b76d8ca8359ca8bc417e8ebf8f",
+      "n": 56875677,
+      "strict_fields_equal": true,
+      "valid_histograms": true,
+      "l1_over_2": 9,
+      "changed_bins": 18,
+      "max_bin_delta": 1
+    },
+    {
+      "sid": "S2-014",
+      "x86_blob": "9ad8d88ccd8e6234da17c7649b33469ebe374855",
+      "arm_blob": "2044c911e97a57a399df2aba1e0e9b077d402afa",
+      "n": 56875677,
+      "strict_fields_equal": true,
+      "valid_histograms": true,
+      "l1_over_2": 13,
+      "changed_bins": 25,
+      "max_bin_delta": 2
+    },
+    {
+      "sid": "S2-015",
+      "x86_blob": "b9bc7ef2d3d56fd29ce38146bca520156ab05e14",
+      "arm_blob": "cfa996b396880601ac7b4dc51dd65fe8231b14d0",
+      "n": 56875677,
+      "strict_fields_equal": true,
+      "valid_histograms": true,
+      "l1_over_2": 11,
+      "changed_bins": 20,
+      "max_bin_delta": 2
+    },
+    {
+      "sid": "S2-016",
+      "x86_blob": "11c2e78167ac8d3db7fd046bb1e67729959a0e50",
+      "arm_blob": "fb1e49aefb5e304e8bf188c2d5c56b43796467f8",
+      "n": 56875677,
+      "strict_fields_equal": true,
+      "valid_histograms": true,
+      "l1_over_2": 8,
+      "changed_bins": 15,
+      "max_bin_delta": 2
+    },
+    {
+      "sid": "S2-017",
+      "x86_blob": "b4aae5aa7719dfd7959ea9757e41f22a7aea948b",
+      "arm_blob": "fd2f9d3baa67adf77b7aef99ed02003aa762ee6d",
+      "n": 56875677,
+      "strict_fields_equal": true,
+      "valid_histograms": true,
+      "l1_over_2": 11,
+      "changed_bins": 22,
+      "max_bin_delta": 1
+    },
+    {
+      "sid": "S2-018",
+      "x86_blob": "c1318dfd5d459d73415022f3a4bb60358b822649",
+      "arm_blob": "cebde6a180467730d45c854b4287ae0d68e33db9",
+      "n": 56875678,
+      "strict_fields_equal": true,
+      "valid_histograms": true,
+      "l1_over_2": 11,
+      "changed_bins": 22,
+      "max_bin_delta": 1
+    },
+    {
+      "sid": "S2-019",
+      "x86_blob": "f99bc149a7ab1eb47c8e82fcaf51fd9d45a0545f",
+      "arm_blob": "63309d270be35504d2ef297322081dde5055c278",
+      "n": 57271111,
+      "strict_fields_equal": true,
+      "valid_histograms": true,
+      "l1_over_2": 13,
+      "changed_bins": 26,
+      "max_bin_delta": 1
+    }
+  ],
+  "cap": 16,
+  "scope": "Historical reports only; no engine execution; evaluation split not accessed."
+}
